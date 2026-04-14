@@ -19,7 +19,7 @@ jobs:
     - name: Add GitHub Packages source
       run: |
         dotnet nuget remove source github || true
-        dotnet nuget add source --username Frensqq --password ${{ secrets.PACK_TOKENS }} --store-password-in-clear-text --name github "https://nuget.pkg.github.com/Frensqq/index.json"
+        dotnet nuget add source --username Frensqq --password ${{ secrets.GITHUB_TOKEN }} --store-password-in-clear-text --name github "https://nuget.pkg.github.com/Frensqq/index.json"
     
     - name: Restore dependencies
       run: dotnet restore
