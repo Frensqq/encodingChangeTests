@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("encodingChangeTests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+83188e9230075dbf515d1372097f0a245dc5e653")]
 [assembly: System.Reflection.AssemblyProductAttribute("encodingChangeTests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("encodingChangeTests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
